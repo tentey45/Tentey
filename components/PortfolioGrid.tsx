@@ -27,7 +27,7 @@ const projects: Project[] = [
     id: '2',
     title: 'Still Here',
     category: 'Films',
-    year: '2025',
+    year: '2026',
     image: '/still-here.JPG',
     slug: 'still-here'
   },
@@ -35,7 +35,7 @@ const projects: Project[] = [
     id: '3',
     title: 'Angkor Wat Collection',
     category: 'Photography',
-    year: '2025',
+    year: '2026',
     image: '/IMG_2620.JPG',
     slug: 'angkor-wat-collection'
   }
@@ -55,11 +55,10 @@ export default function PortfolioGrid() {
           <button
             key={category}
             onClick={() => setFilter(category)}
-            className={`px-8 py-3 text-xs uppercase tracking-widest font-medium transition-colors border ${
-              filter === category
+            className={`px-8 py-3 text-xs uppercase tracking-widest font-medium transition-colors border ${filter === category
                 ? 'bg-white text-black border-white'
                 : 'bg-black text-gray-500 border-gray-800 hover:text-white hover:border-gray-500'
-            }`}
+              }`}
           >
             {category}
           </button>
@@ -102,4 +101,4 @@ export default function PortfolioGrid() {
       </motion.div>
     </div>
   )
-}
+}
