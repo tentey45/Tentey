@@ -40,32 +40,22 @@ const projects = {
   'angkor-wat-collection': {
     title: 'Angkor Wat Collection',
     category: 'Photography',
-    year: '2025',
+    year: '2026',
     image: '/IMG_2620.JPG',
     overview: 'A cinematic photography series capturing the sacred architecture and atmospheric light of Angkor Wat. Each frame highlights the temple complex in dawn glow, shadowed corridors, and quiet reflections.',
     story: 'The Angkor Wat Collection documents a journey through Cambodia’s iconic temple grounds, focusing on texture, scale, and the quiet moments between tourists and ancient stone. The series celebrates the contrast of history and stillness, with every image offering a new perspective on the sacred site.',
     role: 'Photographer',
-    tools: ['Sony a7 IV', '24-70mm lens', 'Natural light'],
+    tools: ['Sony zv-e10 II', 'iPhone 14 Pro Max'],
     gallery: [
-      { src: '/IMG_2620.JPG', description: 'Dawn light spills across the main temple, revealing intricate carvings and the first morning glow.' },
-      { src: '/IMG_2618.JPG', description: 'A quiet courtyard framed by massive stone pillars and deep temple shadow.' },
-      { src: '/IMG_2625.JPG', description: 'Reflections in the moats mirror the temple spires under a soft blue sky.' },
-      { src: '/IMG_2631.JPG', description: 'Ancient bas-reliefs etched in stone, showing the richness of Khmer mythology.' },
-      { src: '/IMG_2649.JPG', description: 'A golden sunrise washes over the gallery walkway, creating a warm, serene mood.' },
-      { src: '/IMG_2648.JPG',
-        description: 'Visitors explore the temple paths, their silhouettes small against towering stone arches.'
-      },
-      { src: '/IMG_2647.JPG', description: 'A close study of weathered carvings and the moss-covered texture of the temple wall.' },
-      { src: '/IMG_2645.JPG', description: 'A sweeping vista of the temple interior with light streaming through ancient windows.' },
-      { src: '/IMG_2632 (2).JPG',
-        description: 'A dramatic shot of the temple towers reflected in the still water of the surrounding moat.'
-      },
-      { src: '/IMG_2652.JPG', description: 'A lone tree grows within the temple grounds, symbolizing nature reclaiming history.' },
-      { src: '/IMG_2651.JPG', description: 'The story of Angkor through weathered stones and the passage of time captured in soft contrast.' },
-      { src: '/IMG_2650.JPG', description: 'Morning mist moves through the temple complex, adding a dreamlike quality to the scene.' },
-      { src: '/IMG_2777.JPG', description: 'A final perspective on the sacred site, where light and shadow accentuate the ancient form.' }
+      { src: '/IMG_2620.JPG', },
+      { src: '/IMG_2618.JPG' },
+      { src: '/IMG_2625.JPG' },
+      { src: '/IMG_2631.JPG' },
+      { src: '/IMG_2649.JPG' },
+      { src: '/IMG_2647.JPG' },
+      { src: '/IMG_2645.JPG' },
+      { src: '/IMG_2777.JPG' }
     ],
-    watchUrl: '#',
     credits: 'Photography Project: Bobo and Tentey | Location: Angkor Wat, Cambodia'
   }
 }
@@ -85,13 +75,6 @@ const relatedProjects = [
     image: '/father.jpg',
     slug: 'father-how-have-you-been'
   },
-  {
-    id: '3',
-    title: 'Angkor Wat Collection',
-    category: 'Photography',
-    image: '/IMG_2620.JPG',
-    slug: 'angkor-wat-collection'
-  }
 ]
 
 interface PageProps {
@@ -130,12 +113,10 @@ export default async function ProjectPage({ params }: PageProps) {
                     <div className="w-full max-w-5xl mx-auto bg-black">
                       <img
                         src={item.src}
-                        alt={item.description}
                         className="w-full h-auto object-contain"
                       />
                     </div>
                     <p className="px-4 py-4 text-muted-gray text-base leading-relaxed bg-dark-bg/70">
-                      {item.description}
                     </p>
                   </div>
                 ))}
@@ -143,14 +124,6 @@ export default async function ProjectPage({ params }: PageProps) {
                   <p className="text-muted-gray text-lg leading-relaxed">
                     {project.story}
                   </p>
-                  <a
-                    href={project.watchUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-block bg-warm-beige text-dark-bg px-8 py-4 rounded-full font-semibold text-lg hover:bg-opacity-80 transition-colors shadow-lg"
-                  >
-                    {project.category === 'Photography' ? 'View the Gallery' : 'Watch the Full Film'}
-                  </a>
                 </div>
               </div>
             </div>
@@ -174,14 +147,6 @@ export default async function ProjectPage({ params }: PageProps) {
                     <span className="text-warm-beige font-semibold block mb-2">Credits</span>
                     <p className="text-muted-gray text-sm">{project.credits}</p>
                   </div>
-                  <a
-                    href={project.watchUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block w-full bg-warm-beige text-dark-bg px-6 py-3 rounded-full font-semibold text-center hover:bg-opacity-80 transition-colors mt-4"
-                  >
-                    {project.category === 'Photography' ? 'View Gallery' : 'Watch on Instagram'}
-                  </a>
                 </div>
               </div>
             </div>

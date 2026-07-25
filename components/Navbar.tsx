@@ -12,7 +12,7 @@ export default function Navbar() {
         <div className="flex justify-between h-20">
           <div className="flex items-center">
             <Link href="/" className="text-white text-xl uppercase tracking-[0.2em] font-medium">
-              Tentey
+              T
             </Link>
           </div>
           <div className="hidden md:flex items-center space-x-10">
@@ -61,4 +61,4 @@ export default function Navbar() {
       </div>
     </nav>
   )
-}
+}

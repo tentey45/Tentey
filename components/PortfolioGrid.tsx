@@ -44,7 +44,7 @@ const projects: Project[] = [
 export default function PortfolioGrid() {
   const [filter, setFilter] = useState('All')
 
-  const categories = ['All', 'Photography', 'Videography', 'Films', 'Behind the Scenes']
+  const categories = ['All', 'Photography','Films']
 
   const filteredProjects = filter === 'All' ? projects : projects.filter(project => project.category === filter)
 
